@@ -8,14 +8,14 @@ function App() {
 
   const options = useMemo<IImageUploaderOptions>(() => {
     return {
-      formats:"all",
+      formats: "all",
       uploaderHeight: 100,
       uploaderWidth: 100,
       multiple: true,
       removeable: true,
       preview: true,
-      showLabel: true, 
-      rotateable: true, 
+      showLabel: true,
+      rotateable: true,
       mirrorable: true
     }
   }, [])
@@ -23,8 +23,8 @@ function App() {
   const translates = useMemo<IImageUploaderTranslates>(() => {
     return {
       upload: "Şəkil Yüklə",
-      label: "Şəkillər seç", 
-      loading: "Yüklənir", 
+      label: "Şəkillər seç",
+      loading: "Yüklənir",
       save: "Yadda saxla"
     }
   }, [])
@@ -47,8 +47,11 @@ function App() {
   }, [])
 
   return (
-    <>
-      <div className='upload-container'>
+    <div className='container'>
+
+      <h1 className='title'>I Image Uploader React Package by Ilham Gurbanly</h1>
+
+      <div>
 
         <IImageUploader
           data={imagesData}
@@ -59,7 +62,18 @@ function App() {
 
       </div>
 
-    </>
+      <section className="doc-container">
+
+        <h2 className="doc-title">Documentation</h2>
+
+        <ul className="doc-list">
+          <li><strong>show: boolean (Required)</strong> - controls whether the modal is visible.</li>
+          
+        </ul>
+
+      </section>
+
+    </div>
   )
 }
 

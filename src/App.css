@@ -1,4 +1,50 @@
-.upload-container {
-    width: 80%;
+html {
+    font-family: Verdana;
+}
+
+:root {
+    --primaryColor: rgb(87, 87, 224);
+}
+
+.container {
+    width: 95%;
     margin: 50px auto 0;
+
+    .title {
+        font-weight: bold;
+        margin: 30px auto;
+        font-size: 20px;
+        text-align: center;
+        color: var(--primaryColor);
+    }
+
+    .doc-container {
+
+        width: 100%;
+        margin: 10px auto;
+
+        .doc-title {
+            font-size: 20px;
+            color:  var(--primaryColor);
+        }
+
+        .doc-list {
+            padding-left: 20px;
+            font-size: 14px;
+            line-height: 25px;
+
+            li {
+                margin-top: 10px;
+            }
+        }
+
+    }
+
+}
+
+@media screen and (min-width: 1024px) {
+
+    .container {
+        width: 80%;
+    }
 }
