@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import './App.css'
-import IImageUploader, { useIImageUploaderData, type IImageUploaderDataReturnedData, type IImageUploaderOptions, type IImageUploaderTranslates, type IImageUploaderRules } from './components/IImageUploader';
+import IImageUploader, { useIImageUploaderData, type IImageUploaderDataReturnedData, type IImageUploaderOptions, type IImageUploaderTranslates, type IImageUploaderRules } from 'i-img-uploader';
+import "i-img-uploader/dist/style.css";
 
 function App() {
 
@@ -51,6 +52,8 @@ function App() {
 
       <h1 className='title'>I Image Uploader React Package by Ilham Gurbanly</h1>
 
+      <p className='desc'>Image Uploader Package. You can preview, edit and remove selected images. Also it is possible to make images rotated and mirrored and to save them. Rules, such as requirement, minimum, maximum. Full support for internationalization,
+        all texts can be translated passing them as props. Image and Error datas are outside of component to have a better control over them.</p>
       <div>
 
         <IImageUploader
@@ -62,7 +65,7 @@ function App() {
 
       </div>
 
-      <a className='btn top-space-sm' href="" target="_blank" type="button">Visit package on npm</a>
+      <a className='btn top-space-sm' href="https://www.npmjs.com/package/i-img-uploader" target="_blank" type="button">Visit package on npm</a>
 
       <section className="doc-container">
 
