@@ -4,6 +4,32 @@ html {
 
 :root {
     --primaryColor: rgb(87, 87, 224);
+    --darkPrimaryColor: rgb(38, 38, 215);
+}
+
+.top-space-sm {
+    margin-top: 20px;
+}
+
+.btn {
+
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+    border: 0;
+    padding: 10px;
+    transition: background-color .3s, transform .3s;
+    background-color: var(--primaryColor);
+    transform: scale(1);
+    border-radius: 5px;
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+
+    &:hover {
+        background-color: var(--darkPrimaryColor);
+        transform: scale(1.1);
+    }
+  
 }
 
 .container {
